@@ -1,0 +1,7 @@
+;Groupe;Nom;Prénom;Code postal;Ville;Adresse;Code postal 2;Ville 2;Adresse 2
+;LK1;ALPHA;Alice;25200;Montbéliard;1 rue de l'Exemple;13001;Marseille;2 avenue Fictive
+;LK1;BRAVO;Bruno;90000;Belfort;3 rue de l'Exemple;;;
+;LK1;CHARLIE;Chloe;25600;Nommay;4 rue de l'Exemple;69001;Lyon;5 avenue Fictive
+;LK2;DELTA;David;25400;Exincourt;6 rue de l'Exemple;;;
+;GB1;ECHO;Emma;90000;Belfort;7 rue de l'Exemple;25500;Morteau;8 avenue Fictive
+;GB2;FOXTROT;Farid;25200;Montbéliard;9 rue de l'Exemple;;;

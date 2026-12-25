@@ -1,0 +1,117 @@
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; min-height: 100vh; }
+
+        header {
+            background: linear-gradient(135deg, #1a365d, #2c7be5);
+            color: white; padding: 25px 40px; text-align: center;
+        }
+        header h1 { font-size: 1.8rem; }
+        header p  { opacity: 0.8; margin-top: 5px; }
+
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+        .card {
+            background: white; border-radius: 12px;
+            padding: 25px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+        .card h2 { margin-bottom: 15px; color: #1a365d; }
+
+        .form-row { display: flex; gap: 12px; flex-wrap: wrap; }
+        .form-row input, .form-row select {
+            flex: 1; padding: 12px 15px;
+            border: 1px solid #e2e8f0; border-radius: 8px;
+            font-size: 1rem; min-width: 150px;
+        }
+        .form-row input:focus, .form-row select:focus { outline: none; border-color: #2c7be5; }
+        .btn {
+            background: #2c7be5; color: white; border: none;
+            padding: 12px 25px; border-radius: 8px; font-size: 1rem; cursor: pointer;
+        }
+        .btn:hover { background: #1a5cb8; }
+        .btn-green { background: #1d9e75; }
+        .btn-green:hover { background: #0f6e56; }
+        .btn-ajouter {
+          
+        text-decoration: none;
+        margin-top:90px
+        }
+
+        .erreur { background: #ffeaea; color: #7a1a1a; padding: 12px 15px; border-radius: 8px; margin-bottom: 20px; }
+
+        .etudiant-card {
+            background: white; border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08); overflow: hidden; margin-bottom: 20px;
+        }
+        .etudiant-header {
+            background: linear-gradient(135deg, #2d3748, #4a5568);
+            color: white; padding: 18px 25px;
+            display: flex; align-items: center; gap: 15px;
+        }
+        .avatar {
+            width: 46px; height: 46px; background: #2c7be5;
+            border-radius: 50%; display: flex; align-items: center;
+            justify-content: center; font-size: 1.1rem; font-weight: bold; flex-shrink: 0;
+        }
+        .etudiant-header h3 { font-size: 1.15rem; }
+        .groupe-badge {
+            display: inline-block; background: rgba(255,255,255,0.2);
+            padding: 3px 10px; border-radius: 20px; font-size: 0.82rem; margin-top: 4px;
+            margin-right: 6px;
+        }
+        .email-badge {
+            display: inline-block; background: rgba(255,255,255,0.15);
+            padding: 3px 10px; border-radius: 20px; font-size: 0.82rem; margin-top: 4px;
+            margin-right: 6px;
+        }
+        .email-badge a { color: white; text-decoration: none; }
+        .email-badge a:hover { text-decoration: underline; }
+        .formation-badge {
+            display: inline-block; background: rgba(255,255,255,0.12);
+            padding: 3px 10px; border-radius: 20px; font-size: 0.82rem; margin-top: 4px;
+        }
+
+        .residences { padding: 18px 25px; }
+        .residence-block {
+            border: 1px solid #e2e8f0; border-radius: 10px;
+            padding: 15px; margin-bottom: 12px;
+        }
+        .res-titre {
+            font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+            color: #888; margin-bottom: 8px; letter-spacing: 0.5px;
+        }
+        .ville-nom { font-size: 1.15rem; font-weight: 700; color: #1a365d; margin-bottom: 10px; }
+        .stats {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 8px; margin-bottom: 10px;
+        }
+        .stat { background: #f7fafc; border-radius: 8px; padding: 8px; text-align: center; }
+        .stat .label { font-size: 0.68rem; color: #999; margin-bottom: 3px; }
+        .stat .val   { font-size: 0.95rem; font-weight: 600; color: #2d3748; }
+        .badge {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            color: white; font-size: 0.78rem; font-weight: 600;
+        }
+        .adresse { font-size: 0.82rem; color: #888; margin-top: 8px; }
+        .aucune  { color: #bbb; font-style: italic; padding: 12px; text-align: center; }
+
+        .groupe-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9rem; }
+        .groupe-table th {
+            background: #1a365d; color: white;
+            padding: 10px 12px; text-align: left;
+        }
+        .groupe-table td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; }
+        .groupe-table tr:hover { background: #f7fafc; }
+        .groupe-table a { color: #2c7be5; text-decoration: none; }
+        .groupe-table a:hover { text-decoration: underline; }
+        .nb-etudiants {
+            display: inline-block; background: #e8f0fe; color: #1a365d;
+            padding: 3px 10px; border-radius: 20px; font-size: 0.85rem; margin-left: 10px;
+        }
+        .sae-badge {
+            display: inline-block; background: #f6ad55; color: #7b341e;
+            padding: 3px 10px; border-radius: 20px; font-size: 0.85rem; margin-left: 8px;
+            font-weight: 600;
+        }
+  
